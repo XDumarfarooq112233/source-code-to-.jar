@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "iwanttomake3x3pickex",
+  "version": "${version}",
+  "name": "Excavator Pickaxe",
+  "description": "Adds a 3x3 mining pickaxe to Minecraft.",
+  "authors": [
+    "Developer"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.dev.iwanttomake3x3pickex.IWantToMake3x3PickexMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
